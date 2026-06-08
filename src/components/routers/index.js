@@ -1,4 +1,4 @@
-import { createRouter,createMemoryHistory } from "vue-router";
+﻿import { createRouter, createWebHistory } from "vue-router";
 import home from './home.vue'
 import books from './books.vue'
 import readers from './readers.vue'
@@ -39,14 +39,14 @@ const routes = [
     component: login
   },
   {
-    path: '/pathMath',
-    name: 'pathMath',
+    path: '/:pathMatch(.*)*',
+    name: 'notFound',
     component: pathMath
   }
 ]
 
 const router = createRouter({
-    history: createMemoryHistory(),
+    history: createWebHistory(),
     routes
 })
 
